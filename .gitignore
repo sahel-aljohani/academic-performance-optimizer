@@ -1,0 +1,11 @@
+# Build output
+bin/
+out/
+build/
+*.class
+
+# Editor / OS files
+.vscode/
+tempCodeRunnerFile.java
+desktop.ini
+Thumbs.db
